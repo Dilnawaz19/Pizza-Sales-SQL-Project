@@ -1,7 +1,6 @@
 <h1 align="center">🍕 Pizza Sales SQL Project</h1>
 
 <p align="center">
-  alt="Pizza Sales Analysis" width="800"/>
 </p>
 
 ## Objective
