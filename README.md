@@ -3,6 +3,8 @@
 <p align="center">
 </p>
 
+![Pizza Sales Analysis](assets/pizza-sales-banner.png)
+
 ## Objective
 Analyze pizza sales data (`pizza` schema) across **Basic**, **Intermediate**, and **Advanced** business questions using **MySQL** to uncover order volume, pricing, size/category demand, peak ordering hours, revenue leaders, and cumulative revenue trends.
 
