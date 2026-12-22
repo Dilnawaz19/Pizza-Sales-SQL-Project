@@ -1,8 +1,5 @@
 <h1 align="center">🍕 Pizza Sales SQL Project</h1>
 
-<p align="center">
-</p>
-
 ![Pizza Sales Analysis](assets/pizza-sales-banner.png)
 
 ## Objective
