@@ -1,6 +1,8 @@
-# Pizza Sales SQL Project
+<h1 align="center">🍕 Pizza Sales SQL Project</h1>
 
-![Pizza Sales Analysis](assets/pizza-sales-banner.png)
+<p align="center">
+  alt="Pizza Sales Analysis" width="800"/>
+</p>
 
 ## Objective
 Analyze pizza sales data (`pizza` schema) across **Basic**, **Intermediate**, and **Advanced** business questions using **MySQL** to uncover order volume, pricing, size/category demand, peak ordering hours, revenue leaders, and cumulative revenue trends.
